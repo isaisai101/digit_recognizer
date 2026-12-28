@@ -1,0 +1,4 @@
+__pycache__/
+*-ubyte
+*.gz
+last_model.npz
